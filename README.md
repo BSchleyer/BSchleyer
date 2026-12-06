@@ -9,7 +9,10 @@
 ### My companies ###
 - Björn Schleyer Einzelunternehmen
 - Schleyer-EDV UG (haftungsbeschränkt)
-- Schleyer & Otto GbR
+- Björn Schleyer Verwaltungs UG (haftungsbeschränkt)
+- BS Operation UG (haftungsbeschränkt)
+- BS Labs UG (haftungsbeschränkt)
+- BS Hosting UG (haftungsbeschränkt)
   
 ---
 
