@@ -11,7 +11,7 @@
 <text x="201.2" y="114" font-size="26" font-weight="700" fill="#1f2328">6</text>
 <text x="201.2" y="136" font-size="12" fill="#59636e">IPv6 prefixes</text>
 <rect x="346.4" y="76" width="147.2" height="74" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
-<text x="360.4" y="114" font-size="26" font-weight="700" fill="#1f2328">12</text>
+<text x="360.4" y="114" font-size="26" font-weight="700" fill="#1f2328">13</text>
 <text x="360.4" y="136" font-size="12" fill="#59636e">neighbours</text>
 <rect x="505.6" y="76" width="147.2" height="74" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
 <text x="519.6" y="114" font-size="26" font-weight="700" fill="#1f2328">6</text>
@@ -53,6 +53,6 @@
 <text x="777.0" y="411" font-size="11" text-anchor="middle" fill="#1a7f37">valid</text>
 <line x1="28" y1="419" x2="812" y2="419" stroke="#d0d7de" stroke-dasharray="2 4"/>
 <text x="28" y="437" font-size="13" fill="#59636e">+ 1 more</text>
-<text x="28" y="464" font-size="11" fill="#59636e">updated 2026-12-06 20:28 UTC · data: RIPEstat (RIS)</text>
+<text x="28" y="464" font-size="11" fill="#59636e">updated 2026-12-07 08:18 UTC · data: RIPEstat (RIS)</text>
 <text x="812" y="464" font-size="11" text-anchor="end" fill="#0969da">bgp.tools/as/215147</text>
 </svg>
